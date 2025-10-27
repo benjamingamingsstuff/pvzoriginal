@@ -6,3 +6,5 @@ well, yeah, but that requires Flashpoint Navigator (the game doesnt work unless 
 technically, it is, but its not a PvZ game, a company (probably EA) made Talkweb change all the textures after December 2024 
 # Why this over Replanted?
 did you really just suggest AI slop over a version of the game that collaborated with PvZ Mods????? how crazy are you???????
+# Playing it offline
+On an Android (or an emulator for Android), install the game from https://github.com/benjamingamingsstuff/pvzoriginal/releases/tag/Offline_Releases
