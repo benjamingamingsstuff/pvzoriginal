@@ -1,4 +1,4 @@
-# Plants vs. Zombies Iriginal Edition (WeChat) Rehosted
+# Plants vs. Zombies Original Edition (WeChat) Rehosted
 this is a rehost of the Chinese Mini Program that primarily was made for WeChat, Plants vs. Zombies Original Edition
 # Can't i just download the game from the Internet Archive and play it?
 well, yeah, but that requires Flashpoint Navigator (the game doesnt work unless its hosted, the Flashpoint Navigator makes it think its hosted) meanwhile my rehost on GitHub works on all web browsers
